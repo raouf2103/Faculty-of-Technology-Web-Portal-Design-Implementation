@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Formulaire de réclamation du département Génie des Procédés.">
+<meta name="keywords" content="Faculté de Technologie, UMBB, Boumerdès, départements, emplois du temps, enseignants, listes des étudiants, réclamation, Moodle">
+<title>Réclamation - Portail FT</title>
+<link rel="icon" href="../images/favicon.png">
+<link rel="stylesheet" href="../css/style.css">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<noscript><style>.ttb[hidden]{display:block!important}</style></noscript>
+</head>
+<body data-dept="procedes" style="--accent:#0b7a6e">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="../index.html"><span class="badge-logo"><img src="../images/logo.png" alt="" width="46" height="33"></span><span>Portail FT<small>Faculté de Technologie, UMBB</small></span></a>
+<button class="icon-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="../index.html">Portail</a><a href="index.html">Accueil</a><a href="emplois.html">Emplois du temps</a><a href="enseignants.html">Enseignants</a><a href="listes.html">Listes des étudiants</a><a href="reclamation.html" aria-current="page">Réclamation</a></nav>
+<a class="btn moodle-btn" href="../moodle.html">Moodle</a>
+<button class="icon-btn theme" type="button" aria-label="Basculer entre thème clair et sombre">Thème</button>
+</div></header>
+<main id="main">
+<section class="hero small solo"><div class="wrap"><div>
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="../index.html">Portail</a> / <a href="index.html">GP</a> / Réclamation</nav>
+<h1>Réclamation</h1><p class="lead">Chaque champ est vérifié avant l'envoi. Votre réclamation reçoit un numéro de suivi.</p><span class="demo">Données de démonstration</span></div></div></section>
+<section class="sec"><div class="wrap split"><div class="card"><div class="ok" id="ok" role="status" hidden>Réclamation enregistrée. Votre numéro de suivi est <strong id="okref"></strong>.</div>
+<form id="rec" class="form" novalidate>
+<div class="field"><label for="nom">Nom</label><input id="nom" autocomplete="family-name"><span class="err" id="e-nom"></span></div>
+<div class="field"><label for="prenom">Prénom</label><input id="prenom" autocomplete="given-name"><span class="err" id="e-prenom"></span></div>
+<div class="field"><label for="matricule">Matricule</label><input id="matricule" maxlength="14"><span class="err" id="e-matricule"></span></div>
+<div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><span class="err" id="e-email"></span></div>
+<div class="field"><label for="spec">Spécialité</label><select id="spec"><option value="">Choisir…</option><option>Génie des Procédés</option></select><span class="err" id="e-spec"></span></div>
+<div class="field"><label for="niveau">Niveau</label><select id="niveau"><option value="">Choisir…</option><option value="L2">Licence 2</option><option value="L3">Licence 3</option><option value="M1">Master 1</option><option value="M2">Master 2</option></select><span class="err" id="e-niveau"></span></div>
+<div class="field full"><label for="type">Type de réclamation</label><select id="type"><option value="">Choisir…</option><option value="note">Note d'un module</option><option value="edt">Emploi du temps</option><option value="ens">Enseignant</option><option value="autre">Autre</option></select><span class="err" id="e-type"></span></div>
+<div class="field full" id="modw" hidden><label for="module">Module concerné</label><input id="module"><span class="err" id="e-module"></span></div>
+<div class="field full"><label for="sujet">Sujet</label><input id="sujet" maxlength="80"><span class="err" id="e-sujet"></span></div>
+<div class="field full"><label for="message">Message</label><textarea id="message" rows="5" maxlength="500"></textarea><span class="count" id="nc">0 / 500</span><span class="err" id="e-message"></span></div>
+<div class="field full"><div class="field check"><input id="certif" type="checkbox"><label for="certif">Je certifie l'exactitude des informations</label></div><span class="err" id="e-certif"></span></div>
+<div class="field full"><div class="cta" style="margin:0"><button class="btn" type="submit">Envoyer la réclamation</button><button class="btn ghost" type="reset">Effacer le formulaire</button></div></div></form></div>
+<div><h2>Mes réclamations</h2><p class="muted small">Elles sont conservées uniquement dans ce navigateur.</p><p class="card" id="hnone">Vous n'avez encore déposé aucune réclamation.</p>
+<div class="tw" id="hwrap" hidden><table class="list" id="hist"><thead><tr><th scope="col">Référence</th><th scope="col">Date</th><th scope="col">Type</th><th scope="col">Sujet</th><th scope="col">Action</th></tr></thead><tbody></tbody></table></div></div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><div class="cols">
+<div><span class="badge-logo"><img src="../images/logo.png" alt="Université M'Hamed Bougara de Boumerdès" width="46" height="33"></span><p style="margin-top:.8rem">Faculté de Technologie<br>Université M'Hamed Bougara de Boumerdès<br>Cité Frantz Fanon, 35000 Boumerdès, Algérie</p></div>
+<div><h2>Le portail</h2><ul><li><a href="../index.html#departements">Départements</a></li><li><a href="../annonces.html">Annonces</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../apropos.html">À propos</a></li></ul></div>
+<div><h2>Ressources</h2><ul><li><a href="../moodle.html">Moodle</a></li><li><a href="https://ft.univ-boumerdes.dz/">Site de la faculté</a></li><li><a href="https://www.univ-boumerdes.dz/">Site de l'université</a></li><li><a href="https://www.facebook.com/UMBB.FT.officiel">Page Facebook</a></li></ul></div>
+<div><h2>Nous joindre</h2><ul><li><a href="mailto:contactft@univ-boumerdes.dz">contactft@univ-boumerdes.dz</a></li><li>+213 (0) 24 24 14 99</li><li><a href="../contact.html">Tous les contacts</a></li></ul></div>
+<p class="copy">© 2026-2027 Faculté de Technologie, UMBB. Projet du module Technologies du Web, M2RT.</p></div></div></footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

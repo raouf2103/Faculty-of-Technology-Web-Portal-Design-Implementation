@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Accès à la plateforme e-learning Moodle de l&#x27;Université de Boumerdès avec votre matricule.">
+<meta name="keywords" content="Faculté de Technologie, UMBB, Boumerdès, départements, emplois du temps, enseignants, listes des étudiants, réclamation, Moodle">
+<title>Accès Moodle - Portail FT</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<noscript><style>.ttb[hidden]{display:block!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="badge-logo"><img src="images/logo.png" alt="" width="46" height="33"></span><span>Portail FT<small>Faculté de Technologie, UMBB</small></span></a>
+<button class="icon-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="index.html#departements">Départements</a><a href="annonces.html">Annonces</a><a href="contact.html">Contact</a></nav>
+<a class="btn moodle-btn" href="moodle.html">Moodle</a>
+<button class="icon-btn theme" type="button" aria-label="Basculer entre thème clair et sombre">Thème</button>
+</div></header>
+<main id="main">
+<section class="hero small solo"><div class="wrap"><div><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Portail</a> / Moodle</nav><h1>Accès Moodle</h1><p class="lead">La plateforme e-learning de l'université : cours, TD, TP et ressources de chaque module.</p></div></div></section>
+<section class="sec"><div class="wrap split"><div class="card"><h2>Se connecter</h2>
+<form id="moodle" data-url="https://elearning.univ-boumerdes.dz/login/index.php" novalidate>
+<div class="field"><label for="mat">Votre matricule (facultatif)</label><input id="mat" autocomplete="username" inputmode="text" placeholder="Ex. 31030077"><span class="err" id="e-mat"></span></div>
+<p class="muted small">Votre matricule est copié pour que vous puissiez le coller dans le champ « Identifiant » de Moodle. Le mot de passe se saisit uniquement sur Moodle : ce portail ne le voit jamais.</p>
+<p class="ok" id="matok" role="status" hidden>Matricule copié. Collez-le dans le champ Identifiant.</p>
+<button class="btn" type="submit">Ouvrir Moodle</button></form></div>
+<div><h2>Comment ça marche</h2><ol class="steps"><li><span>Cliquez sur « Ouvrir Moodle » : la plateforme de l'université s'ouvre dans un nouvel onglet.</span></li>
+<li><span>Saisissez votre matricule dans le champ Identifiant, en minuscules s'il contient des lettres.</span></li>
+<li><span>Saisissez votre mot de passe Moodle, puis choisissez votre cours : le cours, les TD et les TP sont dans la même page.</span></li></ol>
+<p>Un problème de connexion ? Écrivez à <a href="mailto:support_moodle@univ-boumerdes.dz">support_moodle@univ-boumerdes.dz</a> ou consultez le <a href="https://www.univ-boumerdes.dz/GUIDEMoodle2024etudiants.pdf">guide de l'étudiant</a>.</p>
+<p><a href="https://elearning.univ-boumerdes.dz">elearning.univ-boumerdes.dz</a></p></div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><div class="cols">
+<div><span class="badge-logo"><img src="images/logo.png" alt="Université M'Hamed Bougara de Boumerdès" width="46" height="33"></span><p style="margin-top:.8rem">Faculté de Technologie<br>Université M'Hamed Bougara de Boumerdès<br>Cité Frantz Fanon, 35000 Boumerdès, Algérie</p></div>
+<div><h2>Le portail</h2><ul><li><a href="index.html#departements">Départements</a></li><li><a href="annonces.html">Annonces</a></li><li><a href="contact.html">Contact</a></li><li><a href="apropos.html">À propos</a></li></ul></div>
+<div><h2>Ressources</h2><ul><li><a href="moodle.html">Moodle</a></li><li><a href="https://ft.univ-boumerdes.dz/">Site de la faculté</a></li><li><a href="https://www.univ-boumerdes.dz/">Site de l'université</a></li><li><a href="https://www.facebook.com/UMBB.FT.officiel">Page Facebook</a></li></ul></div>
+<div><h2>Nous joindre</h2><ul><li><a href="mailto:contactft@univ-boumerdes.dz">contactft@univ-boumerdes.dz</a></li><li>+213 (0) 24 24 14 99</li><li><a href="contact.html">Tous les contacts</a></li></ul></div>
+<p class="copy">© 2026-2027 Faculté de Technologie, UMBB. Projet du module Technologies du Web, M2RT.</p></div></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
